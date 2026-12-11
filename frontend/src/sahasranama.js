@@ -874,7 +874,7 @@ export const meanings = [
 ],
   [
   ['Manifests according to will', 'Happiness', 'Person in the sun', 'Lotus-eyed', 'Venerable sound'],
-  ['Without beginning or end', 'Creator', 'Producer', 'Ultimate among producers']
+  ['Without beginning or end', 'Originator of the seed of creation', 'Manifests and sustains all of creation from that seed', 'The supreme source, above all creators and sustainers.']
 ],
   [
   ['Immeasurable', 'Controller of sense organs', 'With a lotus in the navel', 'Lord of the immortals'],
@@ -910,7 +910,7 @@ export const meanings = [
 ],
   [
   ['Moves with all', 'Obtains all', 'Shines without change, even after creating ', 'Army for protecting all', 'Destroyer of haters'],
-  ['Propounder of knowledge', 'Knower', 'Not bereft of any branches of knowledge', 'Knowledge as body', 'Enforces practice according to the knowledge of rules', 'Sees beyond']
+  ['Propounder of knowledge', 'Knower', 'Not bereft of any branches of knowledge', 'Knowledge as body', 'Establishes practice according to the knowledge of rules', 'Sees beyond']
 ],
   [
   ['Presides over the world', 'Presides over the compliant', 'Presides over virtue', 'Giver of temporary and the permanent'],
