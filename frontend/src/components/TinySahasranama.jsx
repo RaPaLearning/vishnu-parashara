@@ -3,6 +3,7 @@ import { getAllNameEntries, isSameEntry } from '../nameEntries';
 import { transliterate } from '../transliterate';
 import ScriptSelector from './ScriptSelector';
 import ViewToggleButton from './ViewToggleButton';
+import ResetButton from './ResetButton';
 
 const PEEK_RANGE = 3;
 const WHEEL_THRESHOLD = 40;
@@ -79,6 +80,15 @@ function TinySahasranama({
 
   const goNext = useCallback(() => goTo(indexRef.current + 1), [goTo]);
   const goPrev = useCallback(() => goTo(indexRef.current - 1), [goTo]);
+
+  const handleReset = useCallback(
+    () => {
+      // Bypass the nav cooldown so the reset is never swallowed.
+      lastNavRef.current = 0;
+      goTo(0);
+    },
+    [goTo]
+  );
 
   // Clear the copied chat prompt whenever the highlighted word changes.
   useEffect(() => {
@@ -225,6 +235,7 @@ function TinySahasranama({
           label="Switch to shloka view"
           onClick={onToggleView}
         />
+        <ResetButton label="Go to first name" onClick={handleReset} />
       </div>
       <div className="tiny-carousel" ref={carouselRef}>
         {offsets.map((offset) => {
