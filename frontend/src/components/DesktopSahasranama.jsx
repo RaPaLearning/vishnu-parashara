@@ -5,6 +5,7 @@ import { transliterate } from '../transliterate';
 import MeaningPanel from './MeaningPanel';
 import ScriptSelector from './ScriptSelector';
 import ViewToggleButton from './ViewToggleButton';
+import ResetButton from './ResetButton';
 
 function DesktopSahasranama({
   selectedScript,
@@ -36,6 +37,17 @@ function DesktopSahasranama({
   });
 
   const initialShlokaRef = useRef(highlighted.shloka);
+  const shlokaBoxRef = useRef(null);
+
+  const handleReset = () => {
+    const first = { shloka: 1, line: 1, idx: 0 };
+    setHighlighted(first);
+    setContext('');
+    localStorage.setItem('highlightedWord', JSON.stringify(first));
+    if (shlokaBoxRef.current) {
+      shlokaBoxRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
 
   // Scroll the restored highlight into view once on mount.
   useEffect(() => {
@@ -101,7 +113,7 @@ function DesktopSahasranama({
 
   return (
     <>
-      <div className="shloka-box">
+      <div className="shloka-box" ref={shlokaBoxRef}>
         <div className="script-selector-row">
           <ScriptSelector
             selectedScript={selectedScript}
@@ -111,6 +123,7 @@ function DesktopSahasranama({
             label="Switch to word-by-word view"
             onClick={onToggleView}
           />
+          <ResetButton label="Go to first name" onClick={handleReset} />
         </div>
         {Array.from({ length: numberOfShlokas() }, (_, i) => i + 1).map((shlokaNum) => (
           <div key={shlokaNum} data-shloka={shlokaNum}>
