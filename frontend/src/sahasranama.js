@@ -1029,7 +1029,7 @@ export const meanings = [
   ['Cause of fear', 'Greatest among the powerful', 'Virtue', 'Foremost among those who know virtue']
 ],
   [
-  ['Remover of obstacles', 'Purifier of all ', 'The vital air', 'The life-giver', 'Moves others to bow to Him', 'Well known'],
+  ['Remover of obstacles to unite with Him', 'Purifier of all ', 'The vital air', 'The life-giver', 'Moves others to bow to Him', 'Well known'],
   ['Lives in loving and delightful hearts; like a treasure of gold', 'Enemy-slayer', 'Pervasive', 'Moves towards devotees', 'Never diminishes']
 ],
   [
@@ -1057,7 +1057,7 @@ export const meanings = [
   ['Lives within', 'Affectionate ', 'Possessed of loving children ', 'Has abundant wealth ', 'Quick giver of wealth ']
 ],
   [
-  ['Protector of virtue', 'Makes virtue happen', 'Whose natural way is righteousness itself', 'Commendable, unconditionally auspicious ', 'Free of decrease or destruction', 'Giver of endless existence to the pretentious ', '- with cycles of temporary miseries'],
+  ['Protector of virtue', 'Makes virtue happen', 'Whose natural way is virtue itself', 'Commendable, unconditionally auspicious ', 'Free of decrease or destruction', 'Giver of endless existence to the pretentious ', '- with cycles of temporary miseries'],
   ['Ignores the faults of those who surrender', 'Uncountable rays of knowledge', 'Controller', 'Has made the characteristics of the favored']
 ],
   [
