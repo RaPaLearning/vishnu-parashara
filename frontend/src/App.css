@@ -36,8 +36,8 @@
 
 @media (prefers-color-scheme: dark) {
   .shloka-box {
-    background-color: #322B3B;
-    color: #F4F4F4;
+    background-color: #000000;
+    color: #E7E9EA;
   }
 }
 
@@ -53,7 +53,7 @@
 
 @media (prefers-color-scheme: dark) {
   .script-selector-row {
-    background-color: #322B3B;
+    background-color: #000000;
   }
 }
 
@@ -147,9 +147,9 @@
 
 @media (prefers-color-scheme: dark) {
   .meaning-box {
-    background-color: #1A1A2E; 
+    background-color: #000000; 
     box-shadow: 0 -4px 16px 0 #9370db80; 
-    color: #F4F4F4;
+    color: #E7E9EA;
   }
 }
 
@@ -162,8 +162,8 @@
 
 @media (prefers-color-scheme: dark) {
   .highlight-word {
-    background-color: #1A1A2E; /* dark mode color */
-    color: #F4F4F4;           /* adjust text if needed */
+    background-color: #000000; /* dark mode color */
+    color: #E7E9EA;           /* adjust text if needed */
     box-shadow: 0 4px 12px 0 #9370db80;
   }
 }
@@ -434,12 +434,12 @@
 
 @media (prefers-color-scheme: dark) {
   .tiny-sahasranama {
-    background-color: #1A1A2E;
-    color: #F4F4F4;
+    background-color: #000000;
+    color: #E7E9EA;
   }
 
   .tiny-script-selector {
-    background-color: #322B3B;
+    background-color: #000000;
     box-shadow: 0 2px 10px 0 #9370db66;
   }
 
