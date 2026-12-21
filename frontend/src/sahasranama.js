@@ -1041,7 +1041,7 @@ export const meanings = [
   ['Is the goal', 'Is not the goal', 'Has great treasure', 'Has great objects of enjoyment', 'Great wealth']
 ],
   [
-  ['Never despondent', 'The prodigous', 'The basis', 'Always united to principles', 'The great worship'],
+  ['Never weary, ever alert', 'The prodigous', 'The basis', 'Always united to principles', 'The great worship'],
   ['Moves the stars', 'Bears the stars', 'Capable', 'Diminished', 'Makes everyone work in their roles']
 ],
   [
