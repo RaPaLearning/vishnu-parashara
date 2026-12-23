@@ -1182,7 +1182,7 @@ export const meanings = [
 ],
   [
   ['With four forms: Balabhadra, Vaasudeva, Pradyumna, Aniruddha', 'Four-armed', 'Bifurcates His six qualities for easy grasp', 'Present in the four goals of virtue, wealth, desires and liberation'],
-  ['With devotees in all four states- awake, asleep, deep sleep and beyond', 'Expresses in the actions of creation, sustenance, protection, propagation', 'The One who is known from the four Vedas', 'Whose incarnation is only a part of Him']
+  ["Manifests in gross and subtle forms, according to the devotee's capacity.", 'Expresses in the actions of creation, sustenance, protection, propagation', 'The One who is known from the four Vedas', 'Whose incarnation is only a part of Him']
 ],
   [
   ['Whose incarnations are everywhere, always, forever', 'Who is never mixed up with this world', 'Not overcome by any strength', 'Not bypassed'],
